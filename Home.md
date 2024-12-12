@@ -58,11 +58,9 @@
 
 | Página                        | Descrição                                                                  |
 |-------------------------------|----------------------------------------------------------------------------|
-| **[Primeiros Passos](#)**     | Aprenda a instalar e usar o PlanMilT.                                      |
-| **[Funcionalidades](#)**      | Explore todas as ferramentas e funcionalidades do PlanMilT.                |
-| **[Guia de Instalação](#)**   | Instruções passo a passo para configurar o PlanMilT localmente.            |
-| **[Perguntas Frequentes](#)** | Perguntas comuns sobre o PlanMilT.                                         |
-| **[Contribuir](#)**           | Saiba como você pode contribuir com o projeto.                            |
+| **[Primeiros Passos](Getting-Started)**     | Aprenda a instalar e usar o PlanMilT.                                      |
+| **[Funcionalidades](Features)**      | Explore todas as ferramentas e funcionalidades do PlanMilT.                |
+| **[Perguntas Frequentes](FAQ)** | Perguntas comuns sobre o PlanMilT.                                         |
 
 ---
 
