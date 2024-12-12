@@ -21,11 +21,9 @@
 
 | Page                          | Description                                                                 |
 |-------------------------------|-----------------------------------------------------------------------------|
-| **[Getting Started](#)**      | Learn how to install and use PlanMilT.                                      |
-| **[Features](#)**             | Explore all the tools and functionalities of PlanMilT.                      |
-| **[Installation Guide](#)**   | Step-by-step instructions to set up PlanMilT locally.                      |
-| **[FAQ](#)**                  | Frequently asked questions about PlanMilT.                                  |
-| **[Contribute](#)**           | Find out how you can contribute to the project.                            |
+| **[Getting Started](./Getting-Started.md)**      | Learn how to install and use PlanMilT.                                      |
+| **[Features](./Features.md)**             | Explore all the tools and functionalities of PlanMilT.                      |
+| **[FAQ](./FAQ.md)**                  | Frequently asked questions about PlanMilT.                                  |
 
 ---
 
