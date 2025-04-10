@@ -1,3 +1,90 @@
+## Versão em Português 🇧🇷
+
+O PlanMilT oferece um conjunto rico de funcionalidades para otimizar o planejamento militar tático. Abaixo está uma explicação detalhada de cada função.
+
+---
+
+### Ferramentas de Mapa 🌍
+1. **Ferramentas de Desenho ✏️**  
+   - Adicione linhas, polígonos, círculos e marcadores diretamente no mapa.  
+   - Personalize estilos como cor, linhas tracejadas ou padrões.  
+   - Exemplo: Use linhas tracejadas para representar movimentos inimigos e polígonos para delimitar áreas operacionais.
+
+2. **Editor de Texto 📝**  
+   - Adicione etiquetas de texto personalizáveis ao mapa.  
+   - Edite o tamanho da fonte, cor e alinhamento usando um editor intuitivo.  
+   - Exemplo: Marque pontos estratégicos com notas explicativas.
+
+3. **Ferramentas de Medição 📏**  
+   - Meça distâncias e áreas com precisão.  
+   - Unidades: metros, quilômetros, hectares, etc.  
+   - Exemplo: Calcule o raio operacional de uma unidade.
+
+4. **Seletor de Ícones 🖼️**  
+   - Escolha ícones de uma biblioteca para representar elementos no mapa.  
+   - Categorias personalizáveis para seleção rápida.  
+   - Exemplo: Use ícones de tanques, helicópteros ou infantaria para marcar posições.
+
+---
+
+### Importação e Exportação 📂
+1. **Importação de Arquivos KMZ 📥**  
+   - Importe arquivos KMZ para carregar mapas e sobreposições pré-configurados.  
+   - Exemplo: Carregue uma área de operações definida no Google Earth.
+
+2. **Exportação de Arquivos KMZ 📤**  
+   - Salve seu trabalho como um arquivo KMZ para compartilhar ou arquivar.  
+   - Inclui desenhos, marcadores e etiquetas.  
+   - Exemplo: Envie o plano finalizado para os membros da equipe para análise.
+
+---
+
+### Ferramentas Geoespaciais 🌐
+1. **Busca 🔍**  
+   - Encontre locais por nome ou coordenadas.  
+   - Exemplo: Pesquise uma cidade para centralizar o mapa.
+
+2. **Perfil de Elevação 📊**  
+   - Analise a elevação do terreno entre dois pontos.  
+   - Exemplo: Planeje movimentos em áreas com desníveis significativos.
+
+---
+
+### Gerenciamento de Camadas 🗂️
+1. **Controle de Transparência 🎚️**  
+   - Ajuste a transparência das camadas para melhor visualização.  
+   - Exemplo: Sobreponha imagens de satélite com desenhos operacionais.
+
+2. **Seletor de Camadas 🔃**  
+   - Ative ou desative camadas do mapa para focar em dados específicos.  
+   - Exemplo: Oculte camadas de infraestrutura civil ao planejar manobras táticas.
+
+---
+
+### Melhorias na Experiência do Usuário 🖱️
+1. **Desfazer/Refazer 🔄**  
+   - Reverta erros rapidamente ou refaça ações.  
+   - Exemplo: Ajuste formas de polígonos sem recomeçar.
+
+2. **Segurança Offline 🔐**  
+   - Armazena dados localmente em um banco SQLite para garantir a confidencialidade.  
+   - Exemplo: Use a aplicação em ambientes seguros sem acesso à internet.
+
+---
+
+### Ferramentas de Colaboração 🤝
+1. **Salvar e Carregar Desenhos 💾**  
+   - Salve seu trabalho no servidor e recarregue-o depois.  
+   - Exemplo: Retome uma sessão de planejamento interrompida.
+
+2. **Compartilhamento 🔗**  
+   - Gere links compartilháveis com camadas e dados do mapa.  
+   - Exemplo: Compartilhe um mapa operacional em tempo real com colaboradores.
+
+---
+
+Se precisar de mais detalhes, explore a página de **[FAQ](#)**!
+
 # Features of PlanMilT 🛠️
 
 ## English Version 🇬🇧
@@ -85,89 +172,3 @@ PlanMilT offers a rich set of features to streamline tactical military planning.
 
 ---
 
-## Versão em Português 🇧🇷
-
-O PlanMilT oferece um conjunto rico de funcionalidades para otimizar o planejamento militar tático. Abaixo está uma explicação detalhada de cada função.
-
----
-
-### Ferramentas de Mapa 🌍
-1. **Ferramentas de Desenho ✏️**  
-   - Adicione linhas, polígonos, círculos e marcadores diretamente no mapa.  
-   - Personalize estilos como cor, linhas tracejadas ou padrões.  
-   - Exemplo: Use linhas tracejadas para representar movimentos inimigos e polígonos para delimitar áreas operacionais.
-
-2. **Editor de Texto 📝**  
-   - Adicione etiquetas de texto personalizáveis ao mapa.  
-   - Edite o tamanho da fonte, cor e alinhamento usando um editor intuitivo.  
-   - Exemplo: Marque pontos estratégicos com notas explicativas.
-
-3. **Ferramentas de Medição 📏**  
-   - Meça distâncias e áreas com precisão.  
-   - Unidades: metros, quilômetros, hectares, etc.  
-   - Exemplo: Calcule o raio operacional de uma unidade.
-
-4. **Seletor de Ícones 🖼️**  
-   - Escolha ícones de uma biblioteca para representar elementos no mapa.  
-   - Categorias personalizáveis para seleção rápida.  
-   - Exemplo: Use ícones de tanques, helicópteros ou infantaria para marcar posições.
-
----
-
-### Importação e Exportação 📂
-1. **Importação de Arquivos KMZ 📥**  
-   - Importe arquivos KMZ para carregar mapas e sobreposições pré-configurados.  
-   - Exemplo: Carregue uma área de operações definida no Google Earth.
-
-2. **Exportação de Arquivos KMZ 📤**  
-   - Salve seu trabalho como um arquivo KMZ para compartilhar ou arquivar.  
-   - Inclui desenhos, marcadores e etiquetas.  
-   - Exemplo: Envie o plano finalizado para os membros da equipe para análise.
-
----
-
-### Ferramentas Geoespaciais 🌐
-1. **Busca 🔍**  
-   - Encontre locais por nome ou coordenadas.  
-   - Exemplo: Pesquise uma cidade para centralizar o mapa.
-
-2. **Perfil de Elevação 📊**  
-   - Analise a elevação do terreno entre dois pontos.  
-   - Exemplo: Planeje movimentos em áreas com desníveis significativos.
-
----
-
-### Gerenciamento de Camadas 🗂️
-1. **Controle de Transparência 🎚️**  
-   - Ajuste a transparência das camadas para melhor visualização.  
-   - Exemplo: Sobreponha imagens de satélite com desenhos operacionais.
-
-2. **Seletor de Camadas 🔃**  
-   - Ative ou desative camadas do mapa para focar em dados específicos.  
-   - Exemplo: Oculte camadas de infraestrutura civil ao planejar manobras táticas.
-
----
-
-### Melhorias na Experiência do Usuário 🖱️
-1. **Desfazer/Refazer 🔄**  
-   - Reverta erros rapidamente ou refaça ações.  
-   - Exemplo: Ajuste formas de polígonos sem recomeçar.
-
-2. **Segurança Offline 🔐**  
-   - Armazena dados localmente em um banco SQLite para garantir a confidencialidade.  
-   - Exemplo: Use a aplicação em ambientes seguros sem acesso à internet.
-
----
-
-### Ferramentas de Colaboração 🤝
-1. **Salvar e Carregar Desenhos 💾**  
-   - Salve seu trabalho no servidor e recarregue-o depois.  
-   - Exemplo: Retome uma sessão de planejamento interrompida.
-
-2. **Compartilhamento 🔗**  
-   - Gere links compartilháveis com camadas e dados do mapa.  
-   - Exemplo: Compartilhe um mapa operacional em tempo real com colaboradores.
-
----
-
-Se precisar de mais detalhes, explore a página de **[FAQ](#)**!
