@@ -1,3 +1,76 @@
+# Versão em Português 🇧🇷
+
+Bem-vindo ao PlanMilT! Este guia ajudará você a configurar a aplicação, seja você iniciante ou avançado.
+
+---
+
+### Para Iniciantes 🧑‍💻 (Windows)
+
+1. **Instale o XAMPP:**
+   - Baixe o XAMPP de [Apache Friends](https://www.apachefriends.org/index.html).
+   - Siga as instruções de instalação.
+   - Certifique-se de que **Apache** está em execução no Painel de Controle do XAMPP.
+
+2. **Baixe o PlanMilT:**
+   - Clone o repositório ou faça o download como um arquivo ZIP no GitHub.
+   - Extraia os arquivos na pasta `htdocs` dentro do diretório de instalação do XAMPP.
+
+3. **Prepare o Banco de Dados:**
+   - Certifique-se de que o arquivo `bd.db` está localizado no diretório `database` do projeto.
+   - Nenhuma configuração adicional é necessária para o SQLite.
+
+4. **Execute a Aplicação:**
+   - Abra um navegador e vá para `http://localhost/PlanMilT`.
+   - Comece a explorar!
+
+---
+
+### Para Usuários Avançados 🧑‍🔧 (Linux)
+
+1. **Instale o Apache e o PHP:**
+   - Use o gerenciador de pacotes (e.g., `apt`, `yum`) para instalar:
+     ```bash
+     sudo apt update
+     sudo apt install apache2 php libapache2-mod-php sqlite3
+     ```
+   - Habilite o serviço do Apache:
+     ```bash
+     sudo systemctl start apache2
+     sudo systemctl enable apache2
+     ```
+
+2. **Configure o Projeto:**
+   - Clone o repositório:
+     ```bash
+     git clone https://github.com/your-repo/PlanMilT.git
+     ```
+   - Mova os arquivos para o diretório do servidor web:
+     ```bash
+     sudo mv PlanMilT /var/www/html/
+     ```
+   - Ajuste as permissões:
+     ```bash
+     sudo chown -R www-data:www-data /var/www/html/PlanMilT
+     sudo chmod -R 755 /var/www/html/PlanMilT
+     ```
+
+3. **Verifique o SQLite3:**
+   - Certifique-se de que o arquivo `bd.db` está no diretório correto.
+   - Verifique as permissões de leitura e escrita para o `www-data`.
+
+4. **Acesse a Aplicação:**
+   - Abra um navegador e vá para `http://localhost/PlanMilT`.
+
+---
+
+### Solução de Problemas 🔧
+- Se encontrar problemas com o PHP ou SQLite, verifique se todas as extensões necessárias do PHP (e.g., `pdo_sqlite`) estão habilitadas.
+- Verifique o console do navegador para erros de JavaScript.
+
+---
+
+Se precisar de mais ajuda, confira a página de **[FAQ](#)**!
+
 # Getting Started with PlanMilT 🚀
 
 ## English Version 🇬🇧
@@ -71,75 +144,3 @@ Welcome to PlanMilT! This guide will help you set up the application, whether yo
 
 ---
 
-## Versão em Português 🇧🇷
-
-Bem-vindo ao PlanMilT! Este guia ajudará você a configurar a aplicação, seja você iniciante ou avançado.
-
----
-
-### Para Iniciantes 🧑‍💻 (Windows)
-
-1. **Instale o XAMPP:**
-   - Baixe o XAMPP de [Apache Friends](https://www.apachefriends.org/index.html).
-   - Siga as instruções de instalação.
-   - Certifique-se de que **Apache** está em execução no Painel de Controle do XAMPP.
-
-2. **Baixe o PlanMilT:**
-   - Clone o repositório ou faça o download como um arquivo ZIP no GitHub.
-   - Extraia os arquivos na pasta `htdocs` dentro do diretório de instalação do XAMPP.
-
-3. **Prepare o Banco de Dados:**
-   - Certifique-se de que o arquivo `bd.db` está localizado no diretório `database` do projeto.
-   - Nenhuma configuração adicional é necessária para o SQLite.
-
-4. **Execute a Aplicação:**
-   - Abra um navegador e vá para `http://localhost/PlanMilT`.
-   - Comece a explorar!
-
----
-
-### Para Usuários Avançados 🧑‍🔧 (Linux)
-
-1. **Instale o Apache e o PHP:**
-   - Use o gerenciador de pacotes (e.g., `apt`, `yum`) para instalar:
-     ```bash
-     sudo apt update
-     sudo apt install apache2 php libapache2-mod-php sqlite3
-     ```
-   - Habilite o serviço do Apache:
-     ```bash
-     sudo systemctl start apache2
-     sudo systemctl enable apache2
-     ```
-
-2. **Configure o Projeto:**
-   - Clone o repositório:
-     ```bash
-     git clone https://github.com/your-repo/PlanMilT.git
-     ```
-   - Mova os arquivos para o diretório do servidor web:
-     ```bash
-     sudo mv PlanMilT /var/www/html/
-     ```
-   - Ajuste as permissões:
-     ```bash
-     sudo chown -R www-data:www-data /var/www/html/PlanMilT
-     sudo chmod -R 755 /var/www/html/PlanMilT
-     ```
-
-3. **Verifique o SQLite3:**
-   - Certifique-se de que o arquivo `bd.db` está no diretório correto.
-   - Verifique as permissões de leitura e escrita para o `www-data`.
-
-4. **Acesse a Aplicação:**
-   - Abra um navegador e vá para `http://localhost/PlanMilT`.
-
----
-
-### Solução de Problemas 🔧
-- Se encontrar problemas com o PHP ou SQLite, verifique se todas as extensões necessárias do PHP (e.g., `pdo_sqlite`) estão habilitadas.
-- Verifique o console do navegador para erros de JavaScript.
-
----
-
-Se precisar de mais ajuda, confira a página de **[FAQ](#)**!
