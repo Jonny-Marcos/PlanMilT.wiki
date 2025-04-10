@@ -1,3 +1,33 @@
+## Versão em Português 🇧🇷
+### O que é o PlanMilT? 
+**PlanMilT** é um planejador militar tático inovador projetado para apoiar o ensino e a execução de operações militares. Desenvolvido pelo Capitão Barbosa Oliveira do Exército Brasileiro durante o Curso de Aperfeiçoamento de Oficiais na Escola de Aperfeiçoamento de Oficiais (2024), esta ferramenta combina funcionalidades SIG com recursos intuitivos para otimizar o planejamento.
+
+---
+
+### Principais Funcionalidades 🚀
+- **Ferramentas Interativas de Mapa**: Desenhe linhas, polígonos, círculos e adicione marcadores.
+- **Importação/Exportação de Arquivos**: Suporte para arquivos **KMZ**.
+- **Edição de Texto**: Adicione e personalize textos diretamente no mapa.
+- **Análise Geoespacial**: Meça distâncias e áreas.
+- **Personalização de Camadas**: Ajuste ícones, cores e estilos.
+- **Segurança Offline**: Utiliza banco de dados SQLite3 armazenado localmente.
+
+---
+
+### Visão Geral das Páginas 📖
+
+| Página                        | Descrição                                                                  |
+|-------------------------------|----------------------------------------------------------------------------|
+| **[Primeiros Passos](Getting-Started)**     | Aprenda a instalar e usar o PlanMilT.                                      |
+| **[Funcionalidades](Features)**      | Explore todas as ferramentas e funcionalidades do PlanMilT.                |
+| **[Perguntas Frequentes](FAQ)** | Perguntas comuns sobre o PlanMilT.                                         |
+
+---
+
+### Links 🔗
+- **Teste a Aplicação Online**: [aescoladatatica.fun](http://aescoladatatica.fun/PlanMilT/)
+- **Demonstração no GitHub Pages** (funcionalidade limitada): [jonny-marcos.github.io/PlanMilT](https://jonny-marcos.github.io/PlanMilT)
+
 # Welcome to PlanMilT Wiki! 🌍📚
 
 ## English Version 🇬🇧
@@ -33,41 +63,4 @@
 
 ---
 
-© 2024 - João Marcos Barbosa Oliveira
-
----
-
-## Versão em Português 🇧🇷
-
-### O que é o PlanMilT? 
-**PlanMilT** é um planejador militar tático inovador projetado para apoiar o ensino e a execução de operações militares. Desenvolvido pelo Capitão Barbosa Oliveira do Exército Brasileiro durante o Curso de Aperfeiçoamento de Oficiais na Escola de Aperfeiçoamento de Oficiais (2024), esta ferramenta combina funcionalidades SIG com recursos intuitivos para otimizar o planejamento.
-
----
-
-### Principais Funcionalidades 🚀
-- **Ferramentas Interativas de Mapa**: Desenhe linhas, polígonos, círculos e adicione marcadores.
-- **Importação/Exportação de Arquivos**: Suporte para arquivos **KMZ**.
-- **Edição de Texto**: Adicione e personalize textos diretamente no mapa.
-- **Análise Geoespacial**: Meça distâncias e áreas.
-- **Personalização de Camadas**: Ajuste ícones, cores e estilos.
-- **Segurança Offline**: Utiliza banco de dados SQLite3 armazenado localmente.
-
----
-
-### Visão Geral das Páginas 📖
-
-| Página                        | Descrição                                                                  |
-|-------------------------------|----------------------------------------------------------------------------|
-| **[Primeiros Passos](Getting-Started)**     | Aprenda a instalar e usar o PlanMilT.                                      |
-| **[Funcionalidades](Features)**      | Explore todas as ferramentas e funcionalidades do PlanMilT.                |
-| **[Perguntas Frequentes](FAQ)** | Perguntas comuns sobre o PlanMilT.                                         |
-
----
-
-### Links 🔗
-- **Teste a Aplicação Online**: [aescoladatatica.fun](http://aescoladatatica.fun/PlanMilT/)
-- **Demonstração no GitHub Pages** (funcionalidade limitada): [jonny-marcos.github.io/PlanMilT](https://jonny-marcos.github.io/PlanMilT)
-
----
-
-© 2024 - João Marcos Barbosa Oliveira
+© 2024-2025 - João Marcos Barbosa Oliveira
