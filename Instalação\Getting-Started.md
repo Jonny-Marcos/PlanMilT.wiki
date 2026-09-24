@@ -16,7 +16,7 @@ Bem-vindo ao PlanMilT! Este guia ajudará você a configurar a aplicação, seja
    - Extraia os arquivos na pasta `htdocs` dentro do diretório de instalação do XAMPP.
 
 3. **Prepare o Banco de Dados:**
-   - Certifique-se de que o arquivo `bd.db` está localizado no diretório `database` do projeto.
+   - Certifique-se de que o arquivo `bd.db` está localizado no diretório do projeto.
    - Nenhuma configuração adicional é necessária para o SQLite.
 
 4. **Execute a Aplicação:**
@@ -55,7 +55,7 @@ Bem-vindo ao PlanMilT! Este guia ajudará você a configurar a aplicação, seja
      ```
 
 3. **Verifique o SQLite3:**
-   - Certifique-se de que o arquivo `bd.db` está no diretório correto.
+   - Certifique-se de que o arquivo `bd.db` está no diretório do projeto.
    - Verifique as permissões de leitura e escrita para o `www-data`.
 
 4. **Acesse a Aplicação:**
